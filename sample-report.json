@@ -1,0 +1,156 @@
+{
+  "rowCount": 120,
+  "columnCount": 7,
+  "missing": 18,
+  "duplicateCount": 3,
+  "duplicates": [
+    {
+      "row": 118,
+      "original": 3
+    },
+    {
+      "row": 119,
+      "original": 4
+    },
+    {
+      "row": 120,
+      "original": 5
+    }
+  ],
+  "columns": [
+    {
+      "name": "Order ID",
+      "missing": 0,
+      "distinct": 117,
+      "type": "Category",
+      "mode": "ORD-7103",
+      "frequency": 2,
+      "bins": [
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Region",
+      "missing": 3,
+      "distinct": 4,
+      "type": "Category",
+      "mode": "West",
+      "frequency": 52,
+      "bins": [
+        52,
+        26,
+        20,
+        19
+      ]
+    },
+    {
+      "name": "Product",
+      "missing": 0,
+      "distinct": 5,
+      "type": "Category",
+      "mode": "Desk lamp",
+      "frequency": 31,
+      "bins": [
+        31,
+        24,
+        23,
+        23,
+        19
+      ]
+    },
+    {
+      "name": "Units",
+      "missing": 0,
+      "distinct": 12,
+      "type": "Number",
+      "min": 1,
+      "max": 12,
+      "mean": 6.391666666666667,
+      "bins": [
+        11,
+        13,
+        3,
+        12,
+        13,
+        9,
+        12,
+        8,
+        10,
+        10,
+        12,
+        7
+      ]
+    },
+    {
+      "name": "Revenue",
+      "missing": 4,
+      "distinct": 48,
+      "type": "Number",
+      "min": 18,
+      "max": 504,
+      "mean": 169.75862068965512,
+      "bins": [
+        28,
+        14,
+        14,
+        13,
+        8,
+        13,
+        10,
+        5,
+        3,
+        4,
+        3,
+        1
+      ]
+    },
+    {
+      "name": "Channel",
+      "missing": 2,
+      "distinct": 3,
+      "type": "Category",
+      "mode": "Online",
+      "frequency": 54,
+      "bins": [
+        54,
+        34,
+        30
+      ]
+    },
+    {
+      "name": "Rating",
+      "missing": 9,
+      "distinct": 4,
+      "type": "Number",
+      "min": 2,
+      "max": 5,
+      "mean": 3.7567567567567526,
+      "bins": [
+        18,
+        0,
+        0,
+        26,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0,
+        0,
+        35
+      ]
+    }
+  ],
+  "fictionalSample": true
+}

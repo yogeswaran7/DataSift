@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DataSift · CSV workbench</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="core.js"></script><script defer src="sample.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap"><strong><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#08786e"/><path d="M8 11h20M11 18h14M15 25h6" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg>DataSift</strong>
+<span class="privacy"><i data-icon="shield"></i>On-device only</span></div></header>
+<main class="wrap">
+<div class="intro"><div><div class="eyebrow">CSV WORKBENCH</div><h1>Data quality overview</h1></div>
+<div class="actions"><button id="sample" hidden>Load fictional sample</button><button id="export" title="Includes column names and most frequent values"><i data-icon="download"></i>Export JSON</button><button id="load"><i data-icon="upload"></i>Open CSV</button></div></div>
+<input id="file" hidden type="file" accept=".csv,text/csv">
+<p id="error" role="alert"></p>
+<div class="source"><i data-icon="file"></i><b id="name"></b><span id="badge">Fictional sample</span></div>
+<div id="live" role="status" class="sr"></div>
+<section id="metrics" aria-label="Quality metrics"></section>
+<section class="panel" aria-label="Analysis">
+<nav aria-label="Analysis views"><button data-view="0"><i data-icon="chart"></i>Column profile</button><button data-view="1"><i data-icon="grid"></i>Data preview</button><button data-view="2"><i data-icon="copy"></i>Duplicates <span id="count"></span></button></nav>
+<div class="scroll" tabindex="0" role="region" aria-label="Scrollable results"><table></table></div>
+<div class="bottom"><span id="note"></span><div id="pages"><button id="prev">Previous</button> <button id="next">Next</button></div></div>
+</section>
+<footer>UTF-8 CSV · 5 MiB · 25,000 rows · 100 columns · 250,000 cells max<br>Reports include column names and frequent values. Review before sharing.</footer>
+</main></body></html>

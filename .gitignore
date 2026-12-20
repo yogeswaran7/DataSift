@@ -1,0 +1,3 @@
+*.csv
+datasift-report*.json
+.DS_Store
